@@ -7,28 +7,74 @@
 </head>
 <body>
     <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <title>Thanice Staff Portal</title>
 
     <style>
+
         body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
             background-color: navy;
             color: white;
-            font-family: Arial, sans-serif;
-            text-align: center;
         }
+
+        /* Header Styling */
 
         header {
             background-color: royalblue;
-            padding: 20px;
+            color: gold;
+            padding: 25px;
+            text-align: center;
         }
 
-        footer {
-            margin-top: 40px;
-            padding: 10px;
-            background-color: royalblue;
+        /* Main Content Area */
+
+        .container {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
         }
+
+        h2 {
+            color: gold;
+            margin-top: 30px;
+            border-bottom: 2px solid gold;
+            padding-bottom: 5px;
+        }
+
+        /* About Me Section */
+
+        .about {
+            text-align: left;
+            line-height: 1.6;
+        }
+
+        /* Toolstack Section */
+
+        .toolstack {
+            text-align: left;
+        }
+
+        .toolstack ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+
+        /* Footer Styling (Like Your Screenshot) */
+
+        footer {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            background-color: gold;
+            color: black;
+            text-align: center;
+            padding: 12px;
+            font-weight: bold;
+        }
+
     </style>
 </head>
 
@@ -38,25 +84,36 @@
     <h1>Elite Corp: DevOps Engineering Division</h1>
 </header>
 
-<h2>About Me</h2>
+<div class="container">
 
-<p>
-My name is Obiagwu Chukwuka Freeborn.  
-I am a DevOps Engineer responsible for maintaining infrastructure,
-ensuring high availability, and managing deployments.
-</p>
+    <h2>About Me</h2>
 
-<h2>DevOps Toolstack</h2>
+    <div class="about">
+        <p>
+        My name is Chukwuka Obiagwu, a passionate DevOps Engineer focused on
+        building reliable systems, maintaining infrastructure, and ensuring
+        smooth deployment processes. I am currently developing hands-on
+        experience in version control, collaboration workflows, and
+        infrastructure management using modern DevOps tools.
+        </p>
+    </div>
 
-<ul>
-    <li>Git</li>
-    <li>GitHub</li>
-    <li>HTML / CSS</li>
-    <li>Aws</li>
-    <li>Linux command line</li>
-</ul>
+    <h2>Current DevOps Toolstack</h2>
 
-</body>
-</html>
+    <div class="toolstack">
+        <ul>
+            <li>Git — Version Control Management</li>
+            <li>GitHub — Cloud Repository & Collaboration</li>
+            <li>HTML & CSS — Web Structure and Styling</li>
+            <li>Linux CLI — Command Line Operations</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+System Status: Operational | Managed by Thanice fashion brand DevOps
+</footer>
+
 </body>
 </html>
